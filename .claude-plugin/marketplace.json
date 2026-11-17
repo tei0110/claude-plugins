@@ -9,6 +9,10 @@
     {
       "name": "my",
       "source": "./plugins/my"
+    },
+    {
+      "name": "usage-pane",
+      "source": "./plugins/usage-pane"
     }
   ]
 }

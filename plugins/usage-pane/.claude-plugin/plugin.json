@@ -1,0 +1,10 @@
+{
+  "name": "usage-pane",
+  "version": "0.1.0",
+  "description": "status line と同じ使用量（モデル・コンテキスト・5h/7dレート制限）をペインに出す",
+  "author": {
+    "name": "tei0110",
+    "url": "https://github.com/tei0110"
+  },
+  "types": "./types/index.d.ts"
+}

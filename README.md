@@ -32,6 +32,12 @@
 
 設定例は `plugins/my/skills/verify-loop/examples/`（Laravel+Docker / Flutter / Node）。実行には `python3` が必要。
 
+### `usage-pane`
+
+CLI の status line と同じ使用量（ディレクトリとブランチ、モデル、コンテキスト使用量と使用率、5時間・7日のレート制限と回復時刻）をペインに表示する mod。デスクトップアプリのセッションでは起動時に小さな表示（widget）で自動的に開く。ターミナルでは自動では開かず、`/usage-pane` で開く。
+
+色は `~/.claude/statusline.js` と同じ。使用率は70%以上で黄、90%以上で赤。7日枠は経過率と比べて色を変える。
+
 ## 構成
 
 ```
